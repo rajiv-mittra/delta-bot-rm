@@ -4,7 +4,7 @@ import os
 
 # ----------------- DELTA CLIENT -----------------
 delta_client = DeltaRestClient(
-    base_url='https://api.delta.exchange',  # or testnet
+    base_url='https://cdn-ind.testnet.deltaex.org',  # or testnet
     api_key=os.environ.get("DELTA_API_KEY"),
     api_secret=os.environ.get("DELTA_API_SECRET")
 )
